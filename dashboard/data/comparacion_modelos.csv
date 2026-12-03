@@ -1,0 +1,4 @@
+﻿experimento,n_neighbors,min_cluster_size,min_samples,n_temas,proporcion_sin_asignar,documentos_asignados,tamano_menor_tema,tamano_mayor_tema,silueta_coseno_sin_ruido,diversidad_top10,recuperado_de_guardado,segundos_ajuste
+E1,15,20,5,80,0.24503828723238,4831,20,210,0.1256215274333953,0.93375,False,75.93890683200061
+E2,15,35,10,44,0.207219878105954,5073,35,659,0.11359853297472,0.9318181818181818,False,37.70807195699945
+E3,30,50,10,30,0.1372089388967026,5521,55,656,0.1300751715898513,0.9466666666666668,False,35.21762583000054

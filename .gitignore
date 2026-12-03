@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.streamlit/secrets.toml
+*.zip
+*.pkl
+*.npy
+Preparacion_UNSM_entrega.zip
+resultados_preparacion/
+generadoluegodeejecutar/Actividad3/modelos_guardados/
+generadoluegodeejecutar/Actividad3/cache_embeddings/
+generadoluegodeejecutar/Actividad3/cache_huggingface/
+generadoluegodeejecutar/Actividad3/resultados_modelado/
+generadoluegodeejecutar/Actividad3/unsm_textos_preparados.parquet

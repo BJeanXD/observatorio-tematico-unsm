@@ -1,0 +1,137 @@
+{
+  "version_esquema": 1,
+  "fecha_generacion_utc": "2026-12-03T04:18:41.278187+00:00",
+  "ejecucion_modelo": "20261101T002304658859Z",
+  "modelo_elegido": "E2",
+  "fecha_corte": "2026-09-18",
+  "documentos": 6399,
+  "documentos_con_anio": 6389,
+  "documentos_sin_anio": 10,
+  "documentos_2026": 249,
+  "anio_min": 1989,
+  "anio_max": 2026,
+  "temas_unicos": 44,
+  "documentos_sin_asignar": 1326,
+  "proporcion_sin_asignar": 0.20721987810595405,
+  "etiquetas_estado": {
+    "aprobada": 45
+  },
+  "sha256_parquet_fuente": "f98df42cd25ff8aa155a7e651bb682ede0ebef0008f04f1d466cd5b73e8fc19e",
+  "sha256_documentos": "b0e998ef682f043c6b330c35cd993675c4e554468f3a54f4943dc92df06c90a6",
+  "sha256_temas": "6852955c6daa6d7efe4d41ea3c7b03db6e564047c1ae66ffac5b7aceb73de5ba",
+  "fuente_parquet": "generadoluegodeejecutar\\Actividad3\\unsm_textos_preparados.parquet",
+  "fuente_resultados": "generadoluegodeejecutar\\Actividad3\\resultados_modelado\\20261101T002304658859Z",
+  "diagnostico_modelo": {
+    "n_temas": 44,
+    "proporcion_sin_asignar": 0.20721987810595405,
+    "documentos_asignados": 5073,
+    "tamano_menor_tema": 35,
+    "tamano_mayor_tema": 659,
+    "silueta_coseno_sin_ruido": 0.11359853297472,
+    "diversidad_top10": 0.9318181818181818
+  },
+  "estabilidad": {
+    "ejecutada": true,
+    "semillas": [
+      42,
+      7
+    ],
+    "ari_incluyendo_ruido": 0.7221460596372774,
+    "fraccion_asignada_en_ambas": 0.7507423034849195,
+    "ari_sin_ruido_en_ambas": 0.9814118490841341
+  },
+  "versiones_modelo": {
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "pyarrow": "23.0.1",
+    "bertopic": "0.17.4",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.21.0",
+    "torch": "2.11.0+cpu",
+    "umap-learn": "0.5.12",
+    "hdbscan": "0.8.44",
+    "scikit-learn": "1.6.1",
+    "spacy": "3.8.18"
+  },
+  "config_embeddings": {
+    "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "limite_tokens": 128,
+    "estrategia": "overflow_sin_solapamiento_media_ponderada_L2_v2",
+    "pesos": "numero_de_tokens_de_contenido",
+    "versiones": {
+      "pandas": "2.2.3",
+      "numpy": "2.1.3",
+      "pyarrow": "23.0.1",
+      "bertopic": "0.17.4",
+      "sentence-transformers": "5.7.0",
+      "transformers": "5.21.0",
+      "torch": "2.11.0+cpu",
+      "umap-learn": "0.5.12",
+      "hdbscan": "0.8.44",
+      "scikit-learn": "1.6.1",
+      "spacy": "3.8.18"
+    }
+  },
+  "resumen_preparacion": {
+    "registros_entrada": 6550,
+    "columnas_originales": 64,
+    "columnas_seleccionadas": 17,
+    "registros_excluidos": 151,
+    "excluidos_por_motivo": {
+      "Resumen español no identificado con seguridad: revisión pendiente": 144,
+      "Registro marcado como eliminado": 5,
+      "Sin texto utilizable en resumen ni palabras clave": 2
+    },
+    "documentos_para_modelado": 6399,
+    "documentos_con_fecha_utilizable": 6389,
+    "estados_fecha": {
+      "valida": 6389,
+      "anio_fuera_de_rango": 10
+    },
+    "fuentes_texto": {
+      "resumen_y_palabras_clave": 6399
+    },
+    "seleccion_espanol_todos": {
+      "version_espanola_seleccionada": 6159,
+      "espanol_identificado": 225,
+      "alternancia_compleja_revisar": 47,
+      "frontera_ambigua_revisar": 47,
+      "sin_version_espanola_identificada": 46,
+      "espanol_corto_revisar": 15,
+      "sin_resumen": 7,
+      "sin_espanol_seguro": 4
+    },
+    "regla_idioma": "Solo versión española; no traducir; selección incierta fuera del corpus automático",
+    "alertas_por_tipo_no_sumar": {
+      "handle_repetido": 29,
+      "resumen_repetido": 72,
+      "resumen_corto": 17,
+      "ingreso_posterior_al_corte": 18,
+      "estado_eliminacion_desconocido": 0,
+      "revision_idioma": 15
+    },
+    "registros_con_alguna_alerta": 139,
+    "resumenes_con_entidades_html": 3612,
+    "mediana_palabras_resumen": 276.0,
+    "fecha_corte": "2026-09-18",
+    "limite_anio_minimo": 1900,
+    "fecha_ejecucion_utc": "2026-10-26T00:21:35.343363+00:00",
+    "sha256_archivo_origen": "0d81227ca0d153004eec8f0e66b6f2609eb5aeb607762b8e7c1877318b104621",
+    "versiones": {
+      "pandas": "3.0.1",
+      "openpyxl": "3.1.5",
+      "pyarrow": "26.0.0",
+      "lingua-language-detector": "2.2.0"
+    },
+    "lectura_parquet_verificada": true,
+    "estado": "Corpus para experimentación; revisión semántica, duplicados y estrategia de tokens pendientes"
+  },
+  "advertencias": [
+    "Análisis retrospectivo y exploratorio; no es una validación predictiva.",
+    "El año 2026 es parcial y se excluye por defecto de las tendencias.",
+    "El tema -1 agrupa documentos sin asignación y no es un tema de investigación.",
+    "Las etiquetas de temas requieren revisión humana antes de publicarse como definitivas.",
+    "No se deben interpretar los candidatos emergentes como tendencias confirmadas."
+  ]
+}

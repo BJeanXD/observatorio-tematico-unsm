@@ -1,0 +1,46 @@
+tema_id,etiqueta,descripcion,estado_revision
+-1,Sin asignación (ruido),Documentos que HDBSCAN no asignó a un tema. No es un tema de investigación.,aprobada
+0,"Educación, aprendizaje y gestión escolar","Estrategias didácticas, aprendizaje, gestión educativa y formación docente.",aprobada
+1,Rentabilidad y gestión financiera,"Costos, rentabilidad, liquidez, crédito y gestión financiera de empresas.",aprobada
+2,Salud materna y neonatal,"Embarazo, parto, complicaciones maternas y salud del recién nacido.",aprobada
+3,Tecnología de alimentos y agroindustria,"Secado, extracción, conservación, calidad sensorial y valorización de alimentos.",aprobada
+4,"Cacao, café y cadenas productivas","Producción, productores, rentabilidad y exportación de cacao, café y otros cultivos.",aprobada
+5,Infraestructura vial y caminos rurales,"Diseño, mejoramiento y transitabilidad de caminos vecinales y carreteras.",aprobada
+6,Sistemas de información y tecnología,"Sistemas web, software, gestión de incidencias y seguridad de la información.",aprobada
+7,Marketing y comportamiento del consumidor,"Estrategias de marketing, fidelización, marca y decisiones de compra.",aprobada
+8,"Cultivos, variedades y fertilización","Ensayos de variedades, densidades, fertilización y rendimiento de cultivos.",aprobada
+9,Sanidad vegetal y control fitosanitario,"Control de plagas y enfermedades, fungicidas, biocontrol y manejo de cultivos.",aprobada
+10,Tributación y recaudación fiscal,"Impuestos, evasión, cultura tributaria y recaudación municipal.",aprobada
+11,Turismo y desarrollo local,"Actividad turística, ecoturismo, atractivos y desarrollo socioeconómico local.",aprobada
+12,Tratamiento de aguas residuales,"Filtros, carbón activado, humedales y remoción de contaminantes del agua.",aprobada
+13,Salud sexual y reproductiva,"Métodos anticonceptivos, prevención de VIH/ITS, educación sexual y conductas de riesgo.",aprobada
+14,Presupuesto y gestión municipal,"Ejecución presupuestal, gasto, inversiones y metas de municipalidades.",aprobada
+15,"Biodiversidad, bosques y conservación","Composición florística, ecosistemas, deforestación y conservación de bosques.",aprobada
+16,Talento humano y clima laboral,"Motivación, desempeño, comunicación organizacional y clima laboral.",aprobada
+17,Fertilización y nutrición de cultivos,"Dosis, abonos orgánicos y minerales, y respuesta productiva de cultivos.",aprobada
+18,Gestión de residuos sólidos,"Recolección, segregación, caracterización y gestión de residuos sólidos municipales.",aprobada
+19,Enseñanza y aprendizaje de idiomas,"Didáctica, pronunciación, producción oral y vocabulario en inglés y otros idiomas.",aprobada
+20,Cirugía y complicaciones hospitalarias,"Apendicitis, infecciones postoperatorias y factores de riesgo quirúrgico.",aprobada
+21,Derecho penal y sistema judicial,"Prisión preventiva, delitos, sentencias, derechos y funcionamiento del sistema penal.",aprobada
+22,Salud materno-infantil y lactancia,"Lactancia materna, alimentación, anemia, vacunación y salud de madres y niños.",aprobada
+23,Captura de carbono y biomasa,"Stock de carbono, biomasa, huella de carbono y secuestro en bosques.",aprobada
+24,Agua potable y abastecimiento,"Captación, redes, reservorios y diseño de sistemas de agua potable.",aprobada
+25,Cuidado de enfermería y satisfacción,"Cuidado humanizado, calidad de atención, bioseguridad y satisfacción de usuarios.",aprobada
+26,Calidad del agua y contaminación,"Parámetros fisicoquímicos, oxígeno disuelto, coliformes y calidad de cuerpos de agua.",aprobada
+27,Arquitectura cultural y espacios públicos,"Centros culturales, bibliotecas, espacios recreativos y diseño arquitectónico.",aprobada
+28,Contaminación sonora y calidad del aire,"Ruido ambiental, material particulado y efectos en la salud.",aprobada
+29,"Diabetes, hipertensión y autocuidado","Autocuidado, adherencia y complicaciones en pacientes con enfermedades crónicas.",aprobada
+30,Sanidad animal y parasitología,"Prevalencia de parásitos, brucelosis, sanidad animal y control de vectores.",aprobada
+31,Crecimiento económico e inversión,"Inversión, financiamiento, infraestructura y crecimiento económico regional.",aprobada
+32,Gestión ambiental y riesgos de desastre,"Impacto ambiental, vulnerabilidad, defensas ribereñas y mitigación de riesgos.",aprobada
+33,Educación ambiental y conciencia ecológica,"Actitudes, conciencia ambiental y educación para la conservación.",aprobada
+34,Mecánica de suelos y capacidad portante,"Capacidad portante, cimentaciones, estabilización y comportamiento de suelos.",aprobada
+35,Nutrición animal y producción pecuaria,"Dietas, conversión alimenticia, ganancia de peso y producción de animales.",aprobada
+36,Atención prenatal y salud materna,"Control prenatal, calidad de atención, estimulación y bienestar materno.",aprobada
+37,Concreto y resistencia de materiales,"Resistencia a compresión, agregados, cemento y diseño de mezclas de concreto.",aprobada
+38,Hidrología y balance hídrico,"Precipitaciones, caudal, acuíferos, balance hídrico y simulación hidrológica.",aprobada
+39,"Café: producción, calidad y sanidad","Cultivo, variedades, roya, calidad y exportación de café.",aprobada
+40,Comprensión lectora y didáctica,"Estrategias, velocidad y niveles de comprensión lectora en estudiantes.",aprobada
+41,Violencia familiar y protección,"Violencia familiar, autoestima, medidas de protección y atención a víctimas.",aprobada
+42,Salud mental: depresión y ansiedad,"Depresión, ansiedad, calidad del sueño, suicidio y estilos de vida.",aprobada
+43,Drenaje pluvial y obras hidráulicas,"Diseño hidráulico, colectores y sistemas de drenaje pluvial urbano.",aprobada
